@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-labelledby="title desc">
+  <title id="title">Secademy</title>
+  <desc id="desc">Secademy private security academy logo</desc>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#102a43"/>
+  <path d="M44 19H27c-5.6 0-10 3.2-10 7.3s4.4 7.3 10 7.3h8c5.6 0 10 3.2 10 7.3S40.6 48.2 35 48.2H17" fill="none" stroke="#b4d1c9" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="47" cy="19" r="3" fill="#e0a84f"/>
+  <text x="76" y="38" fill="#102a43" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800" letter-spacing="-1.8">secademy</text>
+</svg>
